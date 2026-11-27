@@ -1,0 +1,8 @@
+/meetings/
+/models/
+/.venv/
+/meeting-recall.zip
+*.log
+__pycache__/
+*.pyc
+.DS_Store
